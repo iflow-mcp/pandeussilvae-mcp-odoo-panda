@@ -3,7 +3,7 @@ requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "mcp-odoo-panda"
+name = "iflow-mcp_pandeussilvae-mcp-odoo-panda"
 version = "0.1.1"
 description = "A Model Context Protocol (MCP) server for Odoo ERP integration."
 readme = "README.md"
